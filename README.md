@@ -1,7 +1,7 @@
 # KZ-filter-for-TIE
 
 MATLAB code for phase retrieval from a through-focus microscopy TIFF stack
-using the transport of intensity equation (TIE), without mirror padding.
+using the transport of intensity equation (TIE).
 This program applies a Kolmogorov-Zurbenko (KZ) filter to suppress cloudy
 background noise in quantitative phase imaging based on TIE.
 
