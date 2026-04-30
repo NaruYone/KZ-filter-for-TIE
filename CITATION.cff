@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the related paper and this repository."
+title: "TIE phase retrieval without mirror padding"
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+version: "0.1.0"
+date-released: "2026-04-30"
+license: "BSD-3-Clause"
+# repository-code: "https://github.com/OWNER/REPOSITORY"
+preferred-citation:
+  type: article
+  title: "TODO: Paper title"
+  authors:
+    - family-names: "TODO"
+      given-names: "TODO"
+  journal: "TODO: Journal name"
+  year: 2026
+  # doi: "10.0000/example-doi"

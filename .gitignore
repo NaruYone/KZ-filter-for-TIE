@@ -1,0 +1,35 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+
+# Local environment and editor files
+.env
+.env.*
+.vscode/
+.idea/
+
+# Raw/private microscopy data and generated outputs
+data/raw/*
+!data/raw/README.md
+data/private/*
+!data/private/README.md
+results/*
+!results/README.md
+
+# Generated images and large derived scientific files
+*.bmp
+*.png
+*.jpg
+*.jpeg
+*.mat
+*.fig
+*.avi
+*.mp4
+
+# Logs
+*.log
