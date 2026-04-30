@@ -25,6 +25,13 @@ public after acceptance or publication.
 - Image Processing Toolbox may be required for TIFF stack and image I/O
   functions such as `tiffreadVolume`, `imwrite`, and `imshow`.
 
+## Example Data
+
+The example TIFF stack included in `data/example/` was converted to 8-bit to
+fit within GitHub file-size constraints. The original microscopy data were
+acquired and analyzed as 16-bit images. If the original 16-bit TIFF stack is
+needed for validation or reuse, please contact the corresponding author.
+
 ## Usage
 
 1. Place a through-focus TIFF stack in `data/example/` for a public example, or
