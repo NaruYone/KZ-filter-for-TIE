@@ -11,9 +11,7 @@ license: "BSD-3-Clause"
 preferred-citation:
   type: article
   title: "TODO: Paper title"
-  authors:
-    - family-names: "TODO"
-      given-names: "TODO"
+  authors: "Naru Yoneda, Tappei Matsuoka, Joe Sakamoto, Takumi Tomoi, Tomomi Nemoto, Yosuke Tamada, and Osamu Matoba."
   journal: "TODO: Journal name"
   year: 2026
   # doi: "10.0000/example-doi"
